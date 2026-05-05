@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "vertical": "Q Comm",
+    "overall_insights_count": 5
+  },
+  "stage_data": {
+    "id": 2,
+    "name": "Browse & Select",
+    "ease_of_use_score": "52%",
+    "drivers": {
+      "functional": ["Need for quick restock", "Price comparison"],
+      "emotional": ["Anxiety over item freshness", "Impulse craving satisfaction"],
+      "social": ["Sharing grocery lists with family"]
+    }
+  },
+  "screens": [
+    {
+      "name": "Grocery Homescreen",
+      "insight_count": 3,
+      "screen_type": "single"
+    },
+    {
+      "name": "Search Results",
+      "insight_count": 2,
+      "screen_type": "single"
+    }
+  ],
+  "insights_list": [
+    {
+      "type": "Pain Point",
+      "category": "Product",
+      "user_type": "Churned",
+      "description": "Users stopped using the service because the 'Freshness Guarantee' was not prominently displayed during selection, leading to distrust.",
+      "screens_involved": ["Grocery Homescreen"]
+    },
+    {
+      "type": "Opportunity",
+      "category": "Design",
+      "user_type": "Existing",
+      "description": "Add 'Frequently Bought Together' bundles on the homescreen to reduce browsing time for repeat customers.",
+      "screens_involved": ["Grocery Homescreen"]
+    },
+    {
+      "type": "Observation",
+      "category": "Business",
+      "user_type": "New",
+      "description": "New users spend 40% more time on the search page comparing unit prices across different brands.",
+      "screens_involved": ["Search Results"]
+    },
+    {
+      "type": "Pain Point",
+      "category": "Design",
+      "user_type": "Existing",
+      "description": "The font size for expiration dates in the product details is too small for older users to read comfortably.",
+      "screens_involved": ["Search Results"]
+    },
+    {
+      "type": "Opportunity",
+      "category": "Product",
+      "user_type": "New",
+      "description": "Implement a 'Quick Add' button directly from the search results to streamline the selection process for first-time users.",
+      "screens_involved": ["Search Results"]
+    }
+  ]
+}
